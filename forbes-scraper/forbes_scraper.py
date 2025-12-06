@@ -77,3 +77,4 @@ with open("Forbes_data.json", "w") as f:
 df = pd.DataFrame(billionaires)
 df.to_csv("Forbes_data.csv")
 print("Scraping complete! Saved → Forbes_data.json")
+
